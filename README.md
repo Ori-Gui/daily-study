@@ -22,15 +22,24 @@ daily-study/
 
 | 날짜 | 분야 | 주제 |
 | --- | --- | --- |
+| 12.01 | CS | [교착상태(Deadlock) — 4대 필요조건·자원 할당 그래프·은행원 알고리즘 안전 순서 계산과 InnoDB 1213·JVM 교착 재시도 설계](daily-study/2026-12-01-deadlock-four-conditions-bankers-algorithm.md) |
 | 11.30 | 인프라·DevOps | [관측성(Observability) 3축과 OpenTelemetry — Prometheus pull 모델·PromQL 함정부터 Spring Boot Micrometer 계측, W3C traceparent 전파, SLI/SLO 기반 알림 설계](daily-study/2026-11-30-observability-prometheus-micrometer-opentelemetry.md) |
 | 11.29 | 백엔드·DB | [HikariCP 커넥션 풀 — 풀 사이징 공식과 커넥션 고갈 진단, 트랜잭션 경계·maxLifetime·MySQL wait_timeout 정합](daily-study/2026-11-29-hikaricp-connection-pool-sizing-and-exhaustion.md) |
 | 11.28 | AI·에이전트 | [AI 에이전트 오케스트레이션 — ReAct vs Plan-and-Execute, LangGraph 상태 그래프·Checkpointer·interrupt, Supervisor/Handoff 멀티 에이전트와 컨텍스트 격리·비용 설계](daily-study/2026-11-28-agent-orchestration-react-langgraph-supervisor.md) |
 | 11.27 | CS | [가상 메모리와 페이지 교체 알고리즘 — OPT·FIFO·LRU·Clock 비교와 Belady의 이상현상·스래싱·워킹셋, Redis·InnoDB LRU 실무](daily-study/2026-11-27-virtual-memory-and-page-replacement-algorithms.md) |
 | 11.26 | 인프라·DevOps | [Kubernetes 무중단 배포와 프로브 — Deployment 롤링 업데이트·Service/Ingress 트래픽 경로부터 Readiness/Liveness/Startup Probe·preStop·Graceful Shutdown까지](daily-study/2026-11-26-kubernetes-zero-downtime-rollout-and-probes.md) |
 | 11.25 | 백엔드·DB | [분산 트랜잭션 — 2PC·Saga·Transactional Outbox: 이중 쓰기 문제부터 보상 트랜잭션·발행 원자성·멱등 소비까지](daily-study/2026-11-25-distributed-transactions-saga-and-outbox-pattern.md) |
-| 11.24 | CS | [TLS 1.3 핸드셰이크와 QUIC·HTTP/3 — 1-RTT 키 스케줄·0-RTT 재전송 위험부터 Nginx·CloudFront 구성까지](daily-study/2026-11-24-tls13-handshake-and-quic-http3.md) |
 
 ### 📅 월별 아카이브
+
+<details>
+<summary><b>2026-12 (1편)</b></summary>
+
+| 날짜 | 분야 | 주제 |
+| --- | --- | --- |
+| 12.01 | CS | [교착상태(Deadlock) — 4대 필요조건·자원 할당 그래프·은행원 알고리즘 안전 순서 계산과 InnoDB 1213·JVM 교착 재시도 설계](daily-study/2026-12-01-deadlock-four-conditions-bankers-algorithm.md) |
+
+</details>
 
 <details>
 <summary><b>2026-11 (27편)</b></summary>
@@ -93,10 +102,11 @@ daily-study/
 </details>
 
 <details>
-<summary><b>CS (4편)</b></summary>
+<summary><b>CS (5편)</b></summary>
 
 | 날짜 | 주제 |
 | --- | --- |
+| 26.12.01 | [교착상태(Deadlock) — 4대 필요조건·자원 할당 그래프·은행원 알고리즘 안전 순서 계산과 InnoDB 1213·JVM 교착 재시도 설계](daily-study/2026-12-01-deadlock-four-conditions-bankers-algorithm.md) |
 | 26.11.27 | [가상 메모리와 페이지 교체 알고리즘 — OPT·FIFO·LRU·Clock 비교와 Belady의 이상현상·스래싱·워킹셋, Redis·InnoDB LRU 실무](daily-study/2026-11-27-virtual-memory-and-page-replacement-algorithms.md) |
 | 26.11.24 | [TLS 1.3 핸드셰이크와 QUIC·HTTP/3 — 1-RTT 키 스케줄·0-RTT 재전송 위험부터 Nginx·CloudFront 구성까지](daily-study/2026-11-24-tls13-handshake-and-quic-http3.md) |
 | 26.11.22 | [CPU 스케줄링 — FCFS·SJF·SRTF·RR·MLFQ와 평균 대기시간 계산, Linux CFS·EEVDF](daily-study/2026-11-22-cpu-scheduling-algorithms-and-linux-cfs.md) |
