@@ -22,20 +22,21 @@ daily-study/
 
 | 날짜 | 분야 | 주제 |
 | --- | --- | --- |
+| 12.06 | AI·에이전트 | [LLM·RAG 평가 파이프라인 — LLM-as-a-Judge의 신뢰 조건(위치·장황함·자기선호 편향과 Cohen's κ), RAGAS 지표(faithfulness·context precision/recall) 분해와 CI 회귀 게이트](daily-study/2026-12-06-llm-rag-evaluation-and-llm-as-a-judge.md) |
 | 12.05 | CS | [캐시 일관성과 자바 메모리 모델 — MESI 상태 전이·스토어 버퍼 재배치부터 volatile/happens-before 안전 출판, false sharing과 @Contended·LongAdder까지](daily-study/2026-12-05-cache-coherence-mesi-and-java-memory-model.md) |
 | 12.04 | 인프라·DevOps | [Nginx 리버스 프록시와 업스트림 로드밸런싱 — proxy_pass URI 규칙·location 매칭·upstream keepalive부터 SSL 종료와 X-Forwarded-*, limit_req 누수 버킷, 502/504를 만드는 타임아웃·DNS 캐시 함정까지](daily-study/2026-12-04-nginx-reverse-proxy-and-upstream-load-balancing.md) |
 | 12.03 | 백엔드·DB | [깊은 페이지네이션 — OFFSET의 선형 비용과 커서(Keyset) 설계: MySQL 실행 계획·복합 인덱스 정합·정렬 키 중복과 동시 삽입 대비](daily-study/2026-12-03-deep-pagination-offset-vs-keyset-cursor.md) |
 | 12.02 | AI·에이전트 | [LLM 구조화 출력과 Function Calling — 문법 제약 디코딩의 원리, 스키마 부분집합 함정, 도구 호출 루프 설계와 프롬프트 캐싱](daily-study/2026-12-02-llm-structured-outputs-and-function-calling.md) |
 | 12.01 | CS | [교착상태(Deadlock) — 4대 필요조건·자원 할당 그래프·은행원 알고리즘 안전 순서 계산과 InnoDB 1213·JVM 교착 재시도 설계](daily-study/2026-12-01-deadlock-four-conditions-bankers-algorithm.md) |
 | 11.30 | 인프라·DevOps | [관측성(Observability) 3축과 OpenTelemetry — Prometheus pull 모델·PromQL 함정부터 Spring Boot Micrometer 계측, W3C traceparent 전파, SLI/SLO 기반 알림 설계](daily-study/2026-11-30-observability-prometheus-micrometer-opentelemetry.md) |
-| 11.29 | 백엔드·DB | [HikariCP 커넥션 풀 — 풀 사이징 공식과 커넥션 고갈 진단, 트랜잭션 경계·maxLifetime·MySQL wait_timeout 정합](daily-study/2026-11-29-hikaricp-connection-pool-sizing-and-exhaustion.md) |
 ### 📅 월별 아카이브
 
 <details>
-<summary><b>2026-12 (5편)</b></summary>
+<summary><b>2026-12 (6편)</b></summary>
 
 | 날짜 | 분야 | 주제 |
 | --- | --- | --- |
+| 12.06 | AI·에이전트 | [LLM·RAG 평가 파이프라인 — LLM-as-a-Judge의 신뢰 조건(위치·장황함·자기선호 편향과 Cohen's κ), RAGAS 지표(faithfulness·context precision/recall) 분해와 CI 회귀 게이트](daily-study/2026-12-06-llm-rag-evaluation-and-llm-as-a-judge.md) |
 | 12.05 | CS | [캐시 일관성과 자바 메모리 모델 — MESI 상태 전이·스토어 버퍼 재배치부터 volatile/happens-before 안전 출판, false sharing과 @Contended·LongAdder까지](daily-study/2026-12-05-cache-coherence-mesi-and-java-memory-model.md) |
 | 12.04 | 인프라·DevOps | [Nginx 리버스 프록시와 업스트림 로드밸런싱 — proxy_pass URI 규칙·location 매칭·upstream keepalive부터 SSL 종료와 X-Forwarded-*, limit_req 누수 버킷, 502/504를 만드는 타임아웃·DNS 캐시 함정까지](daily-study/2026-12-04-nginx-reverse-proxy-and-upstream-load-balancing.md) |
 | 12.03 | 백엔드·DB | [깊은 페이지네이션 — OFFSET의 선형 비용과 커서(Keyset) 설계: MySQL 실행 계획·복합 인덱스 정합·정렬 키 중복과 동시 삽입 대비](daily-study/2026-12-03-deep-pagination-offset-vs-keyset-cursor.md) |
@@ -133,10 +134,11 @@ daily-study/
 </details>
 
 <details>
-<summary><b>AI·에이전트 (5편)</b></summary>
+<summary><b>AI·에이전트 (6편)</b></summary>
 
 | 날짜 | 주제 |
 | --- | --- |
+| 26.12.06 | [LLM·RAG 평가 파이프라인 — LLM-as-a-Judge의 신뢰 조건(위치·장황함·자기선호 편향과 Cohen's κ), RAGAS 지표(faithfulness·context precision/recall) 분해와 CI 회귀 게이트](daily-study/2026-12-06-llm-rag-evaluation-and-llm-as-a-judge.md) |
 | 26.12.02 | [LLM 구조화 출력과 Function Calling — 문법 제약 디코딩의 원리, 스키마 부분집합 함정, 도구 호출 루프 설계와 프롬프트 캐싱](daily-study/2026-12-02-llm-structured-outputs-and-function-calling.md) |
 | 26.11.28 | [AI 에이전트 오케스트레이션 — ReAct vs Plan-and-Execute, LangGraph 상태 그래프·Checkpointer·interrupt, Supervisor/Handoff 멀티 에이전트와 컨텍스트 격리·비용 설계](daily-study/2026-11-28-agent-orchestration-react-langgraph-supervisor.md) |
 | 26.11.23 | [프롬프트 인젝션과 LLM 가드레일 — Lethal Trifecta·Agents Rule of Two·CaMeL과 백엔드 방어 설계](daily-study/2026-11-23-prompt-injection-and-llm-guardrails.md) |
