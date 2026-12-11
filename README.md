@@ -22,21 +22,22 @@ daily-study/
 
 | 날짜 | 분야 | 주제 |
 | --- | --- | --- |
+| 12.11 | 백엔드·DB | [Spring MVC 요청 처리 파이프라인 — Filter·Interceptor·AOP·ArgumentResolver 실행 순서: 필터 순서(인코딩 MIN_VALUE·Security -100·`RequestContext -105`)와 요청 래퍼 규약(≤0), `postHandle` 스킵·`afterCompletion` ex=null, `@Valid` 예외 2종, 비동기 재디스패치와 MDC 유실](daily-study/2026-12-11-spring-mvc-request-pipeline-filter-interceptor-aop-order.md) |
 | 12.10 | AI·에이전트 | [로컬·오픈웨이트 LLM 서빙과 경량화 — GGUF/GPTQ/AWQ 양자화 선택 기준, vLLM PagedAttention·연속 배칭, KV 캐시 128KiB/토큰 계산, Ollama vs vLLM, Spring Boot 연동 함정](daily-study/2026-12-10-local-llm-serving-and-quantization.md) |
 | 12.09 | CS | [대칭키·비대칭키 암호와 전자서명·PKI — 하이브리드 암호화가 필요한 이유: AES 운용 모드와 IV·Nonce 재사용, RSA/ECDSA 키 길이 환산과 패딩, 인증서 체인 검증, 자바 구현 함정](daily-study/2026-12-09-symmetric-asymmetric-encryption-signature-pki.md) |
 | 12.08 | 인프라·DevOps | [AWS VPC 네트워크 설계 — "퍼블릭 서브넷"은 속성이 아니라 라우팅 결과: IGW·NAT·게이트웨이 엔드포인트 경로 설계, 보안 그룹(상태 저장) vs NACL(무상태) 판정 순서, ALB·RDS 배치와 NAT·AZ 간 전송 비용 함정](daily-study/2026-12-08-aws-vpc-subnet-design-security-groups-vs-nacl.md) |
 | 12.07 | 백엔드·DB | [최단경로 알고리즘 3종 — 다익스트라·벨만-포드·플로이드-워셜: 음수 간선에서 갈리는 이유, 우선순위 큐 지연 삭제, INF 오버플로와 경로 복원](daily-study/2026-12-07-shortest-path-dijkstra-bellman-ford-floyd-warshall.md) |
 | 12.06 | AI·에이전트 | [LLM·RAG 평가 파이프라인 — LLM-as-a-Judge의 신뢰 조건(위치·장황함·자기선호 편향과 Cohen's κ), RAGAS 지표(faithfulness·context precision/recall) 분해와 CI 회귀 게이트](daily-study/2026-12-06-llm-rag-evaluation-and-llm-as-a-judge.md) |
 | 12.05 | CS | [캐시 일관성과 자바 메모리 모델 — MESI 상태 전이·스토어 버퍼 재배치부터 volatile/happens-before 안전 출판, false sharing과 @Contended·LongAdder까지](daily-study/2026-12-05-cache-coherence-mesi-and-java-memory-model.md) |
-| 12.04 | 인프라·DevOps | [Nginx 리버스 프록시와 업스트림 로드밸런싱 — proxy_pass URI 규칙·location 매칭·upstream keepalive부터 SSL 종료와 X-Forwarded-*, limit_req 누수 버킷, 502/504를 만드는 타임아웃·DNS 캐시 함정까지](daily-study/2026-12-04-nginx-reverse-proxy-and-upstream-load-balancing.md) |
 
 ### 📅 월별 아카이브
 
 <details>
-<summary><b>2026-12 (10편)</b></summary>
+<summary><b>2026-12 (11편)</b></summary>
 
 | 날짜 | 분야 | 주제 |
 | --- | --- | --- |
+| 12.11 | 백엔드·DB | [Spring MVC 요청 처리 파이프라인 — Filter·Interceptor·AOP·ArgumentResolver 실행 순서: 필터 순서(인코딩 MIN_VALUE·Security -100·`RequestContext -105`)와 요청 래퍼 규약(≤0), `postHandle` 스킵·`afterCompletion` ex=null, `@Valid` 예외 2종, 비동기 재디스패치와 MDC 유실](daily-study/2026-12-11-spring-mvc-request-pipeline-filter-interceptor-aop-order.md) |
 | 12.10 | AI·에이전트 | [로컬·오픈웨이트 LLM 서빙과 경량화 — GGUF/GPTQ/AWQ 양자화 선택 기준, vLLM PagedAttention·연속 배칭, KV 캐시 128KiB/토큰 계산, Ollama vs vLLM, Spring Boot 연동 함정](daily-study/2026-12-10-local-llm-serving-and-quantization.md) |
 | 12.09 | CS | [대칭키·비대칭키 암호와 전자서명·PKI — 하이브리드 암호화가 필요한 이유: AES 운용 모드와 IV·Nonce 재사용, RSA/ECDSA 키 길이 환산과 패딩, 인증서 체인 검증, 자바 구현 함정](daily-study/2026-12-09-symmetric-asymmetric-encryption-signature-pki.md) |
 | 12.08 | 인프라·DevOps | [AWS VPC 네트워크 설계 — "퍼블릭 서브넷"은 속성이 아니라 라우팅 결과: IGW·NAT·게이트웨이 엔드포인트 경로 설계, 보안 그룹(상태 저장) vs NACL(무상태) 판정 순서, ALB·RDS 배치와 NAT·AZ 간 전송 비용 함정](daily-study/2026-12-08-aws-vpc-subnet-design-security-groups-vs-nacl.md) |
@@ -88,10 +89,11 @@ daily-study/
 ### 🗂️ 분야별 목차
 
 <details>
-<summary><b>백엔드·DB (17편)</b></summary>
+<summary><b>백엔드·DB (18편)</b></summary>
 
 | 날짜 | 주제 |
 | --- | --- |
+| 26.12.11 | [Spring MVC 요청 처리 파이프라인 — Filter·Interceptor·AOP·ArgumentResolver 실행 순서: 필터 순서(인코딩 MIN_VALUE·Security -100·`RequestContext -105`)와 요청 래퍼 규약(≤0), `postHandle` 스킵·`afterCompletion` ex=null, `@Valid` 예외 2종, 비동기 재디스패치와 MDC 유실](daily-study/2026-12-11-spring-mvc-request-pipeline-filter-interceptor-aop-order.md) |
 | 26.12.07 | [최단경로 알고리즘 3종 — 다익스트라·벨만-포드·플로이드-워셜: 음수 간선에서 갈리는 이유, 우선순위 큐 지연 삭제, INF 오버플로와 경로 복원](daily-study/2026-12-07-shortest-path-dijkstra-bellman-ford-floyd-warshall.md) |
 | 26.12.03 | [깊은 페이지네이션 — OFFSET의 선형 비용과 커서(Keyset) 설계: MySQL 실행 계획·복합 인덱스 정합·정렬 키 중복과 동시 삽입 대비](daily-study/2026-12-03-deep-pagination-offset-vs-keyset-cursor.md) |
 | 26.11.29 | [HikariCP 커넥션 풀 — 풀 사이징 공식과 커넥션 고갈 진단, 트랜잭션 경계·maxLifetime·MySQL wait_timeout 정합](daily-study/2026-11-29-hikaricp-connection-pool-sizing-and-exhaustion.md) |
