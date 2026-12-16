@@ -22,21 +22,22 @@ daily-study/
 
 | 날짜 | 분야 | 주제 |
 | --- | --- | --- |
+| 12.16 | 인프라·DevOps | [Terraform 기초와 상태(State) 관리 — 선언형 IaC·plan/apply·count/for_each·모듈·S3 원격 백엔드와 네이티브 잠금: state가 필요한 이유와 민감값 평문 저장(`sensitive`는 CLI만 가림, 1.10 ephemeral·1.11 write-only·RDS 관리형 비밀번호), plan 파일과 drift·import·moved·removed, count 중간 삭제 재생성 함정, DynamoDB 잠금 deprecated와 `<key>.tflock`(If-None-Match), CI에서 plan 저장 후 apply](daily-study/2026-12-16-terraform-iac-state-plan-modules-s3-backend.md) |
 | 12.15 | AI·에이전트 | [LLM 에이전트 컨텍스트 엔지니어링 — 컨텍스트 예산·압축(Compaction)·서브에이전트 격리·프리픽스 캐시 적중률: attention n²와 context rot(LongMemEval 113k vs 300토큰)·lost-in-the-middle U자 곡선, 5분 쓰기 1.25×·읽기 0.05~0.1× 손익분기, tool result clearing의 캐시 무효화, 턴 누적 n²/2 비용($2.58→$0.54)](daily-study/2026-12-15-context-engineering-token-budget-compaction-prefix-cache.md) |
 | 12.14 | 백엔드·DB | [MySQL 옵티마이저와 실행 계획(EXPLAIN) — 비용 기반 선택·통계·조인 알고리즘(NL·해시)·filesort: `type`·`key_len`·`rows`×`filtered` 읽는 순서, `eq_range_index_dive_limit` 200과 `range_optimizer_max_mem_size` 8MiB(경고 3170), 8.0.20 해시 조인의 빌드/프로브와 `join_buffer_size` 스필, 히스토그램·`ANALYZE TABLE`, `prefer_ordering_index` 함정](daily-study/2026-12-14-mysql-optimizer-explain-plan-and-join-algorithms.md) |
 | 12.13 | 인프라·DevOps | [GitHub Actions CI/CD 파이프라인 — 잡 격리 실행 모델과 캐시·아티팩트의 역할 분담, `permissions` 최소 권한(`GITHUB_TOKEN` 기본 read), OIDC 무키 배포(`id-token: write`·`sub` 조건), `pull_request_target` pwn request(2026-06 checkout v7 기본 차단)와 `run:` 스크립트 인젝션, GHCR 403·캐시 스코프 함정](daily-study/2026-12-13-github-actions-cicd-pipeline-cache-artifact-oidc-security.md) |
 | 12.12 | CS | [웹 애플리케이션 보안 — OWASP Top 10:2025와 SQL Injection·XSS·CSRF·SSRF: 파서·해석기 경계로 보는 인젝션 원리, PreparedStatement가 막는 것과 ORDER BY 화이트리스트가 필요한 이유, 문맥별 출력 인코딩과 CSP, SameSite Lax+POST 2분 예외, SSRF 리다이렉트·DNS rebinding 우회와 IMDSv2, IDOR 소유자 검사](daily-study/2026-12-12-web-application-security-owasp-top10-xss-csrf-ssrf-sqli.md) |
 | 12.11 | 백엔드·DB | [Spring MVC 요청 처리 파이프라인 — Filter·Interceptor·AOP·ArgumentResolver 실행 순서: 필터 순서(인코딩 MIN_VALUE·Security -100·`RequestContext -105`)와 요청 래퍼 규약(≤0), `postHandle` 스킵·`afterCompletion` ex=null, `@Valid` 예외 2종, 비동기 재디스패치와 MDC 유실](daily-study/2026-12-11-spring-mvc-request-pipeline-filter-interceptor-aop-order.md) |
 | 12.10 | AI·에이전트 | [로컬·오픈웨이트 LLM 서빙과 경량화 — GGUF/GPTQ/AWQ 양자화 선택 기준, vLLM PagedAttention·연속 배칭, KV 캐시 128KiB/토큰 계산, Ollama vs vLLM, Spring Boot 연동 함정](daily-study/2026-12-10-local-llm-serving-and-quantization.md) |
-| 12.09 | CS | [대칭키·비대칭키 암호와 전자서명·PKI — 하이브리드 암호화가 필요한 이유: AES 운용 모드와 IV·Nonce 재사용, RSA/ECDSA 키 길이 환산과 패딩, 인증서 체인 검증, 자바 구현 함정](daily-study/2026-12-09-symmetric-asymmetric-encryption-signature-pki.md) |
 
 ### 📅 월별 아카이브
 
 <details>
-<summary><b>2026-12 (15편)</b></summary>
+<summary><b>2026-12 (16편)</b></summary>
 
 | 날짜 | 분야 | 주제 |
 | --- | --- | --- |
+| 12.16 | 인프라·DevOps | [Terraform 기초와 상태(State) 관리 — 선언형 IaC·plan/apply·count/for_each·모듈·S3 원격 백엔드와 네이티브 잠금: state가 필요한 이유와 민감값 평문 저장(`sensitive`는 CLI만 가림, 1.10 ephemeral·1.11 write-only·RDS 관리형 비밀번호), plan 파일과 drift·import·moved·removed, count 중간 삭제 재생성 함정, DynamoDB 잠금 deprecated와 `<key>.tflock`(If-None-Match), CI에서 plan 저장 후 apply](daily-study/2026-12-16-terraform-iac-state-plan-modules-s3-backend.md) |
 | 12.15 | AI·에이전트 | [LLM 에이전트 컨텍스트 엔지니어링 — 컨텍스트 예산·압축(Compaction)·서브에이전트 격리·프리픽스 캐시 적중률: attention n²와 context rot(LongMemEval 113k vs 300토큰)·lost-in-the-middle U자 곡선, 5분 쓰기 1.25×·읽기 0.05~0.1× 손익분기, tool result clearing의 캐시 무효화, 턴 누적 n²/2 비용($2.58→$0.54)](daily-study/2026-12-15-context-engineering-token-budget-compaction-prefix-cache.md) |
 | 12.14 | 백엔드·DB | [MySQL 옵티마이저와 실행 계획(EXPLAIN) — 비용 기반 선택·통계·조인 알고리즘(NL·해시)·filesort: `type`·`key_len`·`rows`×`filtered` 읽는 순서, `eq_range_index_dive_limit` 200과 `range_optimizer_max_mem_size` 8MiB(경고 3170), 8.0.20 해시 조인의 빌드/프로브와 `join_buffer_size` 스필, 히스토그램·`ANALYZE TABLE`, `prefer_ordering_index` 함정](daily-study/2026-12-14-mysql-optimizer-explain-plan-and-join-algorithms.md) |
 | 12.13 | 인프라·DevOps | [GitHub Actions CI/CD 파이프라인 — 잡 격리 실행 모델과 캐시·아티팩트의 역할 분담, `permissions` 최소 권한(`GITHUB_TOKEN` 기본 read), OIDC 무키 배포(`id-token: write`·`sub` 조건), `pull_request_target` pwn request(2026-06 checkout v7 기본 차단)와 `run:` 스크립트 인젝션, GHCR 403·캐시 스코프 함정](daily-study/2026-12-13-github-actions-cicd-pipeline-cache-artifact-oidc-security.md) |
@@ -136,10 +137,11 @@ daily-study/
 </details>
 
 <details>
-<summary><b>인프라·DevOps (7편)</b></summary>
+<summary><b>인프라·DevOps (8편)</b></summary>
 
 | 날짜 | 주제 |
 | --- | --- |
+| 26.12.16 | [Terraform 기초와 상태(State) 관리 — 선언형 IaC·plan/apply·count/for_each·모듈·S3 원격 백엔드와 네이티브 잠금: state가 필요한 이유와 민감값 평문 저장(`sensitive`는 CLI만 가림, 1.10 ephemeral·1.11 write-only·RDS 관리형 비밀번호), plan 파일과 drift·import·moved·removed, count 중간 삭제 재생성 함정, DynamoDB 잠금 deprecated와 `<key>.tflock`(If-None-Match), CI에서 plan 저장 후 apply](daily-study/2026-12-16-terraform-iac-state-plan-modules-s3-backend.md) |
 | 26.12.13 | [GitHub Actions CI/CD 파이프라인 — 잡 격리 실행 모델과 캐시·아티팩트의 역할 분담, `permissions` 최소 권한(`GITHUB_TOKEN` 기본 read), OIDC 무키 배포(`id-token: write`·`sub` 조건), `pull_request_target` pwn request(2026-06 checkout v7 기본 차단)와 `run:` 스크립트 인젝션, GHCR 403·캐시 스코프 함정](daily-study/2026-12-13-github-actions-cicd-pipeline-cache-artifact-oidc-security.md) |
 | 26.12.08 | [AWS VPC 네트워크 설계 — "퍼블릭 서브넷"은 속성이 아니라 라우팅 결과: IGW·NAT·게이트웨이 엔드포인트 경로 설계, 보안 그룹(상태 저장) vs NACL(무상태) 판정 순서, ALB·RDS 배치와 NAT·AZ 간 전송 비용 함정](daily-study/2026-12-08-aws-vpc-subnet-design-security-groups-vs-nacl.md) |
 | 26.12.04 | [Nginx 리버스 프록시와 업스트림 로드밸런싱 — proxy_pass URI 규칙·location 매칭·upstream keepalive부터 SSL 종료와 X-Forwarded-*, limit_req 누수 버킷, 502/504를 만드는 타임아웃·DNS 캐시 함정까지](daily-study/2026-12-04-nginx-reverse-proxy-and-upstream-load-balancing.md) |
