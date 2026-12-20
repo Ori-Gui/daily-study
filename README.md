@@ -22,21 +22,22 @@ daily-study/
 
 | 날짜 | 분야 | 주제 |
 | --- | --- | --- |
+| 12.20 | 인프라·DevOps | [Jenkins Pipeline 심화 — Declarative vs Scripted, Jenkinsfile·Agent·Credentials·병렬/조건 실행과 보안: Controller–Agent–Executor–Workspace 실행 모델, Groovy CPS와 `@NonCPS`, `withCredentials` 마스킹·Groovy 보간 함정, `when`·`parallel`·`matrix`·`post`, Shared Library와 멀티브랜치·웹훅](daily-study/2026-12-20-jenkins-pipeline-declarative-scripted-agents-credentials.md) |
 | 12.19 | AI·에이전트 | [AI 코딩 에이전트 실무 워크플로우 — Claude Code·OpenAI Codex 비교, `CLAUDE.md`/`AGENTS.md` 프로젝트 메모리 설계, Git Worktree 병렬 작업 격리와 테스트 주도 검증(Red→Green)·최소 권한 보안](daily-study/2026-12-19-ai-coding-agents-claude-code-codex-workflow-verification.md) |
 | 12.18 | CS | [컴퓨터 구조 — CPU 파이프라이닝·3대 해저드·분기 예측·인터럽트와 DMA: 5단계 파이프라인(IF~WB)과 Throughput, 구조(I/D 캐시 분리)·데이터(RAW·포워딩·Load-Use 1사이클 버블·OoO)·제어(2-bit·TAGE 분기 예측·투기적 실행 Flush), 하드웨어 인터럽트 vs 트랩(IDT·Top/Bottom-half), DMA(Cycle Stealing·Zero-Copy `sendfile`)와 NAPI](daily-study/2026-12-18-cpu-pipelining-hazards-branch-prediction-interrupt-dma.md) |
 | 12.17 | 백엔드·DB | [Spring Batch — Chunk 지향 처리·트랜잭션 경계·재시도/스킵·재시작과 멱등성: JobInstance·JobExecution·ExecutionContext(BATCH_* 메타 테이블), chunk 단위 커밋 롤백과 ItemStream 재시작, retryLimit 의미(5.x 총 시도 vs 6.0 재시도 횟수)·SkipListener·ShedLock 중복 실행 방지](daily-study/2026-12-17-spring-batch-chunk-oriented-processing-retry-skip-restart.md) |
 | 12.16 | 인프라·DevOps | [Terraform 기초와 상태(State) 관리 — 선언형 IaC·plan/apply·count/for_each·모듈·S3 원격 백엔드와 네이티브 잠금: state가 필요한 이유와 민감값 평문 저장(`sensitive`는 CLI만 가림, 1.10 ephemeral·1.11 write-only·RDS 관리형 비밀번호), plan 파일과 drift·import·moved·removed, count 중간 삭제 재생성 함정, DynamoDB 잠금 deprecated와 `<key>.tflock`(If-None-Match), CI에서 plan 저장 후 apply](daily-study/2026-12-16-terraform-iac-state-plan-modules-s3-backend.md) |
 | 12.15 | AI·에이전트 | [LLM 에이전트 컨텍스트 엔지니어링 — 컨텍스트 예산·압축(Compaction)·서브에이전트 격리·프리픽스 캐시 적중률: attention n²와 context rot(LongMemEval 113k vs 300토큰)·lost-in-the-middle U자 곡선, 5분 쓰기 1.25×·읽기 0.05~0.1× 손익분기, tool result clearing의 캐시 무효화, 턴 누적 n²/2 비용($2.58→$0.54)](daily-study/2026-12-15-context-engineering-token-budget-compaction-prefix-cache.md) |
 | 12.14 | 백엔드·DB | [MySQL 옵티마이저와 실행 계획(EXPLAIN) — 비용 기반 선택·통계·조인 알고리즘(NL·해시)·filesort: `type`·`key_len`·`rows`×`filtered` 읽는 순서, `eq_range_index_dive_limit` 200과 `range_optimizer_max_mem_size` 8MiB(경고 3170), 8.0.20 해시 조인의 빌드/프로브와 `join_buffer_size` 스필, 히스토그램·`ANALYZE TABLE`, `prefer_ordering_index` 함정](daily-study/2026-12-14-mysql-optimizer-explain-plan-and-join-algorithms.md) |
-| 12.13 | 인프라·DevOps | [GitHub Actions CI/CD 파이프라인 — 잡 격리 실행 모델과 캐시·아티팩트의 역할 분담, `permissions` 최소 권한(`GITHUB_TOKEN` 기본 read), OIDC 무키 배포(`id-token: write`·`sub` 조건), `pull_request_target` pwn request(2026-06 checkout v7 기본 차단)와 `run:` 스크립트 인젝션, GHCR 403·캐시 스코프 함정](daily-study/2026-12-13-github-actions-cicd-pipeline-cache-artifact-oidc-security.md) |
 
 ### 📅 월별 아카이브
 
 <details>
-<summary><b>2026-12 (19편)</b></summary>
+<summary><b>2026-12 (20편)</b></summary>
 
 | 날짜 | 분야 | 주제 |
 | --- | --- | --- |
+| 12.20 | 인프라·DevOps | [Jenkins Pipeline 심화 — Declarative vs Scripted, Jenkinsfile·Agent·Credentials·병렬/조건 실행과 보안: Controller–Agent–Executor–Workspace 실행 모델, Groovy CPS와 `@NonCPS`, `withCredentials` 마스킹·Groovy 보간 함정, `when`·`parallel`·`matrix`·`post`, Shared Library와 멀티브랜치·웹훅](daily-study/2026-12-20-jenkins-pipeline-declarative-scripted-agents-credentials.md) |
 | 12.19 | AI·에이전트 | [AI 코딩 에이전트 실무 워크플로우 — Claude Code·OpenAI Codex 비교, `CLAUDE.md`/`AGENTS.md` 프로젝트 메모리 설계, Git Worktree 병렬 작업 격리와 테스트 주도 검증(Red→Green)·최소 권한 보안](daily-study/2026-12-19-ai-coding-agents-claude-code-codex-workflow-verification.md) |
 | 12.18 | CS | [컴퓨터 구조 — CPU 파이프라이닝·3대 해저드·분기 예측·인터럽트와 DMA: 5단계 파이프라인(IF~WB)과 Throughput, 구조(I/D 캐시 분리)·데이터(RAW·포워딩·Load-Use 1사이클 버블·OoO)·제어(2-bit·TAGE 분기 예측·투기적 실행 Flush), 하드웨어 인터럽트 vs 트랩(IDT·Top/Bottom-half), DMA(Cycle Stealing·Zero-Copy `sendfile`)와 NAPI](daily-study/2026-12-18-cpu-pipelining-hazards-branch-prediction-interrupt-dma.md) |
 | 12.17 | 백엔드·DB | [Spring Batch — Chunk 지향 처리·트랜잭션 경계·재시도/스킵·재시작과 멱등성: JobInstance·JobExecution·ExecutionContext(BATCH_* 메타 테이블), chunk 단위 커밋 롤백과 ItemStream 재시작, retryLimit 의미(5.x 총 시도 vs 6.0 재시도 횟수)·SkipListener·ShedLock 중복 실행 방지](daily-study/2026-12-17-spring-batch-chunk-oriented-processing-retry-skip-restart.md) |
@@ -142,10 +143,11 @@ daily-study/
 </details>
 
 <details>
-<summary><b>인프라·DevOps (8편)</b></summary>
+<summary><b>인프라·DevOps (9편)</b></summary>
 
 | 날짜 | 주제 |
 | --- | --- |
+| 26.12.20 | [Jenkins Pipeline 심화 — Declarative vs Scripted, Jenkinsfile·Agent·Credentials·병렬/조건 실행과 보안: Controller–Agent–Executor–Workspace 실행 모델, Groovy CPS와 `@NonCPS`, `withCredentials` 마스킹·Groovy 보간 함정, `when`·`parallel`·`matrix`·`post`, Shared Library와 멀티브랜치·웹훅](daily-study/2026-12-20-jenkins-pipeline-declarative-scripted-agents-credentials.md) |
 | 26.12.16 | [Terraform 기초와 상태(State) 관리 — 선언형 IaC·plan/apply·count/for_each·모듈·S3 원격 백엔드와 네이티브 잠금: state가 필요한 이유와 민감값 평문 저장(`sensitive`는 CLI만 가림, 1.10 ephemeral·1.11 write-only·RDS 관리형 비밀번호), plan 파일과 drift·import·moved·removed, count 중간 삭제 재생성 함정, DynamoDB 잠금 deprecated와 `<key>.tflock`(If-None-Match), CI에서 plan 저장 후 apply](daily-study/2026-12-16-terraform-iac-state-plan-modules-s3-backend.md) |
 | 26.12.13 | [GitHub Actions CI/CD 파이프라인 — 잡 격리 실행 모델과 캐시·아티팩트의 역할 분담, `permissions` 최소 권한(`GITHUB_TOKEN` 기본 read), OIDC 무키 배포(`id-token: write`·`sub` 조건), `pull_request_target` pwn request(2026-06 checkout v7 기본 차단)와 `run:` 스크립트 인젝션, GHCR 403·캐시 스코프 함정](daily-study/2026-12-13-github-actions-cicd-pipeline-cache-artifact-oidc-security.md) |
 | 26.12.08 | [AWS VPC 네트워크 설계 — "퍼블릭 서브넷"은 속성이 아니라 라우팅 결과: IGW·NAT·게이트웨이 엔드포인트 경로 설계, 보안 그룹(상태 저장) vs NACL(무상태) 판정 순서, ALB·RDS 배치와 NAT·AZ 간 전송 비용 함정](daily-study/2026-12-08-aws-vpc-subnet-design-security-groups-vs-nacl.md) |
