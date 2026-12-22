@@ -22,21 +22,22 @@ daily-study/
 
 | 날짜 | 분야 | 주제 |
 | --- | --- | --- |
+| 12.22 | CS | [통계적 가설검정과 p-value — 1종·2종 오류·검정력, t검정·Welch·대응표본·ANOVA·카이제곱과 다중비교 보정(Bonferroni·Holm·BH FDR): p-value의 정확한 정의(H0가 참일 확률 아님)와 t=2.0·df=24 양측 p=0.0569, Welch t=−1.202(p=0.234)·95% CI, ANOVA F=22.55와 Tukey 사후검정, 2×2 카이제곱 5.714=z²와 Yates 보정, 5%→6% 검출 표본수 8,158명/군·peeking 위양성률 7.5%·SRM 검사](daily-study/2026-12-22-hypothesis-testing-p-value-error-power-ab-test.md) |
 | 12.21 | 백엔드·DB | [Rate Limiting — 토큰 버킷·누수 버킷·슬라이딩 윈도우·GCRA와 Redis Lua 분산 레이트 리미터: 고정 윈도우 2배 경계 버스트와 Cloudflare 슬라이딩 카운터(오판율 0.003%·평균 6% 차이), 토큰 버킷 리필 수식과 GCRA TAT 단일 키, `INCR`+`EXPIRE` race·Lua 원자성·해시 태그·관리형 Redis `TIME` 제약, fail-open vs fail-closed와 429·`Retry-After`·Problem Details](daily-study/2026-12-21-rate-limiting-algorithms-redis-lua-distributed-limiter.md) |
 | 12.20 | 인프라·DevOps | [Jenkins Pipeline 심화 — Declarative vs Scripted, Jenkinsfile·Agent·Credentials·병렬/조건 실행과 보안: Controller–Agent–Executor–Workspace 실행 모델, Groovy CPS와 `@NonCPS`, `withCredentials` 마스킹·Groovy 보간 함정, `when`·`parallel`·`matrix`·`post`, Shared Library와 멀티브랜치·웹훅](daily-study/2026-12-20-jenkins-pipeline-declarative-scripted-agents-credentials.md) |
 | 12.19 | AI·에이전트 | [AI 코딩 에이전트 실무 워크플로우 — Claude Code·OpenAI Codex 비교, `CLAUDE.md`/`AGENTS.md` 프로젝트 메모리 설계, Git Worktree 병렬 작업 격리와 테스트 주도 검증(Red→Green)·최소 권한 보안](daily-study/2026-12-19-ai-coding-agents-claude-code-codex-workflow-verification.md) |
 | 12.18 | CS | [컴퓨터 구조 — CPU 파이프라이닝·3대 해저드·분기 예측·인터럽트와 DMA: 5단계 파이프라인(IF~WB)과 Throughput, 구조(I/D 캐시 분리)·데이터(RAW·포워딩·Load-Use 1사이클 버블·OoO)·제어(2-bit·TAGE 분기 예측·투기적 실행 Flush), 하드웨어 인터럽트 vs 트랩(IDT·Top/Bottom-half), DMA(Cycle Stealing·Zero-Copy `sendfile`)와 NAPI](daily-study/2026-12-18-cpu-pipelining-hazards-branch-prediction-interrupt-dma.md) |
 | 12.17 | 백엔드·DB | [Spring Batch — Chunk 지향 처리·트랜잭션 경계·재시도/스킵·재시작과 멱등성: JobInstance·JobExecution·ExecutionContext(BATCH_* 메타 테이블), chunk 단위 커밋 롤백과 ItemStream 재시작, retryLimit 의미(5.x 총 시도 vs 6.0 재시도 횟수)·SkipListener·ShedLock 중복 실행 방지](daily-study/2026-12-17-spring-batch-chunk-oriented-processing-retry-skip-restart.md) |
 | 12.16 | 인프라·DevOps | [Terraform 기초와 상태(State) 관리 — 선언형 IaC·plan/apply·count/for_each·모듈·S3 원격 백엔드와 네이티브 잠금: state가 필요한 이유와 민감값 평문 저장(`sensitive`는 CLI만 가림, 1.10 ephemeral·1.11 write-only·RDS 관리형 비밀번호), plan 파일과 drift·import·moved·removed, count 중간 삭제 재생성 함정, DynamoDB 잠금 deprecated와 `<key>.tflock`(If-None-Match), CI에서 plan 저장 후 apply](daily-study/2026-12-16-terraform-iac-state-plan-modules-s3-backend.md) |
-| 12.15 | AI·에이전트 | [LLM 에이전트 컨텍스트 엔지니어링 — 컨텍스트 예산·압축(Compaction)·서브에이전트 격리·프리픽스 캐시 적중률: attention n²와 context rot(LongMemEval 113k vs 300토큰)·lost-in-the-middle U자 곡선, 5분 쓰기 1.25×·읽기 0.05~0.1× 손익분기, tool result clearing의 캐시 무효화, 턴 누적 n²/2 비용($2.58→$0.54)](daily-study/2026-12-15-context-engineering-token-budget-compaction-prefix-cache.md) |
 
 ### 📅 월별 아카이브
 
 <details>
-<summary><b>2026-12 (21편)</b></summary>
+<summary><b>2026-12 (22편)</b></summary>
 
 | 날짜 | 분야 | 주제 |
 | --- | --- | --- |
+| 12.22 | CS | [통계적 가설검정과 p-value — 1종·2종 오류·검정력, t검정·Welch·대응표본·ANOVA·카이제곱과 다중비교 보정(Bonferroni·Holm·BH FDR): p-value의 정확한 정의(H0가 참일 확률 아님)와 t=2.0·df=24 양측 p=0.0569, Welch t=−1.202(p=0.234)·95% CI, ANOVA F=22.55와 Tukey 사후검정, 2×2 카이제곱 5.714=z²와 Yates 보정, 5%→6% 검출 표본수 8,158명/군·peeking 위양성률 7.5%·SRM 검사](daily-study/2026-12-22-hypothesis-testing-p-value-error-power-ab-test.md) |
 | 12.21 | 백엔드·DB | [Rate Limiting — 토큰 버킷·누수 버킷·슬라이딩 윈도우·GCRA와 Redis Lua 분산 레이트 리미터: 고정 윈도우 2배 경계 버스트와 Cloudflare 슬라이딩 카운터(오판율 0.003%·평균 6% 차이), 토큰 버킷 리필 수식과 GCRA TAT 단일 키, `INCR`+`EXPIRE` race·Lua 원자성·해시 태그·관리형 Redis `TIME` 제약, fail-open vs fail-closed와 429·`Retry-After`·Problem Details](daily-study/2026-12-21-rate-limiting-algorithms-redis-lua-distributed-limiter.md) |
 | 12.20 | 인프라·DevOps | [Jenkins Pipeline 심화 — Declarative vs Scripted, Jenkinsfile·Agent·Credentials·병렬/조건 실행과 보안: Controller–Agent–Executor–Workspace 실행 모델, Groovy CPS와 `@NonCPS`, `withCredentials` 마스킹·Groovy 보간 함정, `when`·`parallel`·`matrix`·`post`, Shared Library와 멀티브랜치·웹훅](daily-study/2026-12-20-jenkins-pipeline-declarative-scripted-agents-credentials.md) |
 | 12.19 | AI·에이전트 | [AI 코딩 에이전트 실무 워크플로우 — Claude Code·OpenAI Codex 비교, `CLAUDE.md`/`AGENTS.md` 프로젝트 메모리 설계, Git Worktree 병렬 작업 격리와 테스트 주도 검증(Red→Green)·최소 권한 보안](daily-study/2026-12-19-ai-coding-agents-claude-code-codex-workflow-verification.md) |
@@ -128,10 +129,11 @@ daily-study/
 </details>
 
 <details>
-<summary><b>CS (9편)</b></summary>
+<summary><b>CS (10편)</b></summary>
 
 | 날짜 | 주제 |
 | --- | --- |
+| 26.12.22 | [통계적 가설검정과 p-value — 1종·2종 오류·검정력, t검정·Welch·대응표본·ANOVA·카이제곱과 다중비교 보정(Bonferroni·Holm·BH FDR): p-value의 정확한 정의(H0가 참일 확률 아님)와 t=2.0·df=24 양측 p=0.0569, Welch t=−1.202(p=0.234)·95% CI, ANOVA F=22.55와 Tukey 사후검정, 2×2 카이제곱 5.714=z²와 Yates 보정, 5%→6% 검출 표본수 8,158명/군·peeking 위양성률 7.5%·SRM 검사](daily-study/2026-12-22-hypothesis-testing-p-value-error-power-ab-test.md) |
 | 26.12.18 | [컴퓨터 구조 — CPU 파이프라이닝·3대 해저드·분기 예측·인터럽트와 DMA: 5단계 파이프라인(IF~WB)과 Throughput, 구조(I/D 캐시 분리)·데이터(RAW·포워딩·Load-Use 1사이클 버블·OoO)·제어(2-bit·TAGE 분기 예측·투기적 실행 Flush), 하드웨어 인터럽트 vs 트랩(IDT·Top/Bottom-half), DMA(Cycle Stealing·Zero-Copy `sendfile`)와 NAPI](daily-study/2026-12-18-cpu-pipelining-hazards-branch-prediction-interrupt-dma.md) |
 | 26.12.12 | [웹 애플리케이션 보안 — OWASP Top 10:2025와 SQL Injection·XSS·CSRF·SSRF: 파서·해석기 경계로 보는 인젝션 원리, PreparedStatement가 막는 것과 ORDER BY 화이트리스트가 필요한 이유, 문맥별 출력 인코딩과 CSP, SameSite Lax+POST 2분 예외, SSRF 리다이렉트·DNS rebinding 우회와 IMDSv2, IDOR 소유자 검사](daily-study/2026-12-12-web-application-security-owasp-top10-xss-csrf-ssrf-sqli.md) |
 | 26.12.09 | [대칭키·비대칭키 암호와 전자서명·PKI — 하이브리드 암호화가 필요한 이유: AES 운용 모드와 IV·Nonce 재사용, RSA/ECDSA 키 길이 환산과 패딩, 인증서 체인 검증, 자바 구현 함정](daily-study/2026-12-09-symmetric-asymmetric-encryption-signature-pki.md) |
