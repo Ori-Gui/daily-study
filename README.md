@@ -22,21 +22,22 @@ daily-study/
 
 | 날짜 | 분야 | 주제 |
 | --- | --- | --- |
+| 12.24 | 인프라·DevOps | [Argo CD GitOps — Application·AppProject·ApplicationSet과 동기화 루프, drift 감지·sync-wave·Argo Rollouts Canary: Sync와 Health의 구분·기본 120초+60초 지터 refresh, ignoreDifferences(HPA replicas·webhook 변이·`100m`→`0.1`)와 RespectIgnoreDifferences, automated sync의 고유 SHA당 1회·실패 시 재시도 없음·prune/selfHeal 기본 false·allowEmpty, phase→wave(2초)→kind→name 순서와 PreSync 마이그레이션 훅, 멀티소스 `$values`·Canary setWeight·AnalysisTemplate](daily-study/2026-12-24-argocd-gitops-application-sync-selfheal-sync-waves-rollouts.md) |
 | 12.23 | AI·에이전트 | [추론 모델과 테스트 타임 컴퓨트 — CoT·Self-Consistency·PRM·RLVR(GRPO)부터 thinking budget·effort 제어까지: CoT(PaLM 540B GSM8K 17.9%→56.9%)·zero-shot CoT(10.4%→40.7%)와 self-consistency(56.5%→74.4%, 40표본), Snell 테스트 타임 스케일링(compute-optimal >4×·14× 큰 모델 상회 조건), PRM 78.2% vs ORM 72.4% vs 다수결 69.6%(best-of-1860), RLVR·GRPO(DeepSeek-R1-Zero AIME24 15.6%→77.9%, R1 79.8%), s1 budget forcing(1K 샘플·AIME24 50%→57%)·과잉 사고(2+3에 토큰 1,953%↑), OpenAI reasoning.effort·Anthropic adaptive thinking·Gemini thinking_budget/thinking_level·DeepSeek reasoning_content와 reasoning tokens 과금·max_output_tokens 절단·tool 루프 규칙](daily-study/2026-12-23-reasoning-models-test-time-compute-rlvr-budget-control.md) |
 | 12.22 | CS | [통계적 가설검정과 p-value — 1종·2종 오류·검정력, t검정·Welch·대응표본·ANOVA·카이제곱과 다중비교 보정(Bonferroni·Holm·BH FDR): p-value의 정확한 정의(H0가 참일 확률 아님)와 t=2.0·df=24 양측 p=0.0569, Welch t=−1.202(p=0.234)·95% CI, ANOVA F=22.55와 Tukey 사후검정, 2×2 카이제곱 5.714=z²와 Yates 보정, 5%→6% 검출 표본수 8,158명/군·peeking 위양성률 7.5%·SRM 검사](daily-study/2026-12-22-hypothesis-testing-p-value-error-power-ab-test.md) |
 | 12.21 | 백엔드·DB | [Rate Limiting — 토큰 버킷·누수 버킷·슬라이딩 윈도우·GCRA와 Redis Lua 분산 레이트 리미터: 고정 윈도우 2배 경계 버스트와 Cloudflare 슬라이딩 카운터(오판율 0.003%·평균 6% 차이), 토큰 버킷 리필 수식과 GCRA TAT 단일 키, `INCR`+`EXPIRE` race·Lua 원자성·해시 태그·관리형 Redis `TIME` 제약, fail-open vs fail-closed와 429·`Retry-After`·Problem Details](daily-study/2026-12-21-rate-limiting-algorithms-redis-lua-distributed-limiter.md) |
 | 12.20 | 인프라·DevOps | [Jenkins Pipeline 심화 — Declarative vs Scripted, Jenkinsfile·Agent·Credentials·병렬/조건 실행과 보안: Controller–Agent–Executor–Workspace 실행 모델, Groovy CPS와 `@NonCPS`, `withCredentials` 마스킹·Groovy 보간 함정, `when`·`parallel`·`matrix`·`post`, Shared Library와 멀티브랜치·웹훅](daily-study/2026-12-20-jenkins-pipeline-declarative-scripted-agents-credentials.md) |
 | 12.19 | AI·에이전트 | [AI 코딩 에이전트 실무 워크플로우 — Claude Code·OpenAI Codex 비교, `CLAUDE.md`/`AGENTS.md` 프로젝트 메모리 설계, Git Worktree 병렬 작업 격리와 테스트 주도 검증(Red→Green)·최소 권한 보안](daily-study/2026-12-19-ai-coding-agents-claude-code-codex-workflow-verification.md) |
 | 12.18 | CS | [컴퓨터 구조 — CPU 파이프라이닝·3대 해저드·분기 예측·인터럽트와 DMA: 5단계 파이프라인(IF~WB)과 Throughput, 구조(I/D 캐시 분리)·데이터(RAW·포워딩·Load-Use 1사이클 버블·OoO)·제어(2-bit·TAGE 분기 예측·투기적 실행 Flush), 하드웨어 인터럽트 vs 트랩(IDT·Top/Bottom-half), DMA(Cycle Stealing·Zero-Copy `sendfile`)와 NAPI](daily-study/2026-12-18-cpu-pipelining-hazards-branch-prediction-interrupt-dma.md) |
-| 12.17 | 백엔드·DB | [Spring Batch — Chunk 지향 처리·트랜잭션 경계·재시도/스킵·재시작과 멱등성: JobInstance·JobExecution·ExecutionContext(BATCH_* 메타 테이블), chunk 단위 커밋 롤백과 ItemStream 재시작, retryLimit 의미(5.x 총 시도 vs 6.0 재시도 횟수)·SkipListener·ShedLock 중복 실행 방지](daily-study/2026-12-17-spring-batch-chunk-oriented-processing-retry-skip-restart.md) |
 
 ### 📅 월별 아카이브
 
 <details>
-<summary><b>2026-12 (23편)</b></summary>
+<summary><b>2026-12 (24편)</b></summary>
 
 | 날짜 | 분야 | 주제 |
 | --- | --- | --- |
+| 12.24 | 인프라·DevOps | [Argo CD GitOps — Application·AppProject·ApplicationSet과 동기화 루프, drift 감지·sync-wave·Argo Rollouts Canary: Sync와 Health의 구분·기본 120초+60초 지터 refresh, ignoreDifferences(HPA replicas·webhook 변이·`100m`→`0.1`)와 RespectIgnoreDifferences, automated sync의 고유 SHA당 1회·실패 시 재시도 없음·prune/selfHeal 기본 false·allowEmpty, phase→wave(2초)→kind→name 순서와 PreSync 마이그레이션 훅, 멀티소스 `$values`·Canary setWeight·AnalysisTemplate](daily-study/2026-12-24-argocd-gitops-application-sync-selfheal-sync-waves-rollouts.md) |
 | 12.23 | AI·에이전트 | [추론 모델과 테스트 타임 컴퓨트 — CoT·Self-Consistency·PRM·RLVR(GRPO)부터 thinking budget·effort 제어까지: CoT(PaLM 540B GSM8K 17.9%→56.9%)·zero-shot CoT(10.4%→40.7%)와 self-consistency(56.5%→74.4%, 40표본), Snell 테스트 타임 스케일링(compute-optimal >4×·14× 큰 모델 상회 조건), PRM 78.2% vs ORM 72.4% vs 다수결 69.6%(best-of-1860), RLVR·GRPO(DeepSeek-R1-Zero AIME24 15.6%→77.9%, R1 79.8%), s1 budget forcing(1K 샘플·AIME24 50%→57%)·과잉 사고(2+3에 토큰 1,953%↑), OpenAI reasoning.effort·Anthropic adaptive thinking·Gemini thinking_budget/thinking_level·DeepSeek reasoning_content와 reasoning tokens 과금·max_output_tokens 절단·tool 루프 규칙](daily-study/2026-12-23-reasoning-models-test-time-compute-rlvr-budget-control.md) |
 | 12.22 | CS | [통계적 가설검정과 p-value — 1종·2종 오류·검정력, t검정·Welch·대응표본·ANOVA·카이제곱과 다중비교 보정(Bonferroni·Holm·BH FDR): p-value의 정확한 정의(H0가 참일 확률 아님)와 t=2.0·df=24 양측 p=0.0569, Welch t=−1.202(p=0.234)·95% CI, ANOVA F=22.55와 Tukey 사후검정, 2×2 카이제곱 5.714=z²와 Yates 보정, 5%→6% 검출 표본수 8,158명/군·peeking 위양성률 7.5%·SRM 검사](daily-study/2026-12-22-hypothesis-testing-p-value-error-power-ab-test.md) |
 | 12.21 | 백엔드·DB | [Rate Limiting — 토큰 버킷·누수 버킷·슬라이딩 윈도우·GCRA와 Redis Lua 분산 레이트 리미터: 고정 윈도우 2배 경계 버스트와 Cloudflare 슬라이딩 카운터(오판율 0.003%·평균 6% 차이), 토큰 버킷 리필 수식과 GCRA TAT 단일 키, `INCR`+`EXPIRE` race·Lua 원자성·해시 태그·관리형 Redis `TIME` 제약, fail-open vs fail-closed와 429·`Retry-After`·Problem Details](daily-study/2026-12-21-rate-limiting-algorithms-redis-lua-distributed-limiter.md) |
@@ -148,10 +149,11 @@ daily-study/
 </details>
 
 <details>
-<summary><b>인프라·DevOps (9편)</b></summary>
+<summary><b>인프라·DevOps (10편)</b></summary>
 
 | 날짜 | 주제 |
 | --- | --- |
+| 26.12.24 | [Argo CD GitOps — Application·AppProject·ApplicationSet과 동기화 루프, drift 감지·sync-wave·Argo Rollouts Canary: Sync와 Health의 구분·기본 120초+60초 지터 refresh, ignoreDifferences(HPA replicas·webhook 변이·`100m`→`0.1`)와 RespectIgnoreDifferences, automated sync의 고유 SHA당 1회·실패 시 재시도 없음·prune/selfHeal 기본 false·allowEmpty, phase→wave(2초)→kind→name 순서와 PreSync 마이그레이션 훅, 멀티소스 `$values`·Canary setWeight·AnalysisTemplate](daily-study/2026-12-24-argocd-gitops-application-sync-selfheal-sync-waves-rollouts.md) |
 | 26.12.20 | [Jenkins Pipeline 심화 — Declarative vs Scripted, Jenkinsfile·Agent·Credentials·병렬/조건 실행과 보안: Controller–Agent–Executor–Workspace 실행 모델, Groovy CPS와 `@NonCPS`, `withCredentials` 마스킹·Groovy 보간 함정, `when`·`parallel`·`matrix`·`post`, Shared Library와 멀티브랜치·웹훅](daily-study/2026-12-20-jenkins-pipeline-declarative-scripted-agents-credentials.md) |
 | 26.12.16 | [Terraform 기초와 상태(State) 관리 — 선언형 IaC·plan/apply·count/for_each·모듈·S3 원격 백엔드와 네이티브 잠금: state가 필요한 이유와 민감값 평문 저장(`sensitive`는 CLI만 가림, 1.10 ephemeral·1.11 write-only·RDS 관리형 비밀번호), plan 파일과 drift·import·moved·removed, count 중간 삭제 재생성 함정, DynamoDB 잠금 deprecated와 `<key>.tflock`(If-None-Match), CI에서 plan 저장 후 apply](daily-study/2026-12-16-terraform-iac-state-plan-modules-s3-backend.md) |
 | 26.12.13 | [GitHub Actions CI/CD 파이프라인 — 잡 격리 실행 모델과 캐시·아티팩트의 역할 분담, `permissions` 최소 권한(`GITHUB_TOKEN` 기본 read), OIDC 무키 배포(`id-token: write`·`sub` 조건), `pull_request_target` pwn request(2026-06 checkout v7 기본 차단)와 `run:` 스크립트 인젝션, GHCR 403·캐시 스코프 함정](daily-study/2026-12-13-github-actions-cicd-pipeline-cache-artifact-oidc-security.md) |
